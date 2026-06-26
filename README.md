@@ -4,7 +4,7 @@ A Tic-Tac-Toe app where you play against an AI opponent that never loses.
 
 Built with React. The core Minimax algorithm is also implemented as a standalone C++ CLI tool in the `/cpp` folder.
 
-🔗 Live Demo — (your vercel link here)
+🔗 Live Demo — https://tic-tac-toe-min-max-five.vercel.app/
 
 ---
 
