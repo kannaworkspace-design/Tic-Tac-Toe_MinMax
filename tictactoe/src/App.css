@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 32px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  grid-template-rows: repeat(3, 110px);
+  gap: 8px;
+  background-color: #f0f2f5;
+}
+
+.cell {
+  width: 110px;
+  height: 110px;
+  background-color: #fff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.15s ease;
+  color: #1a1a2e;
+}
+
+.cell:hover {
+  background-color: #eef2f7;
+  transform: scale(1.03);
+}
+
+.cell.filled {
+  cursor: default;
+}
+
+.cell.filled:hover {
+  transform: none;
+  background-color: #fff;
+}
+
+.cell.x {
+  color: #0077b6;
+}
+
+.cell.o {
+  color: #e63946;
+}
+
+.cell.winning {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.controls {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.status {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  min-height: 28px;
+}
+
+.btn {
+  padding: 10px 36px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #1a1a2e;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
